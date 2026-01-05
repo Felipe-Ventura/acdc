@@ -20,9 +20,10 @@
         .floating-wa { position: fixed; bottom: 30px; right: 30px; z-index: 1000; }
         .countdown { font-size: 2.5rem; color: #FF0000; }
         .price-highlight { font-size: 3.5rem; color: #FFD700; text-shadow: 0 0 20px #FF0000; }
+        .price-note { font-size: 1.1rem; color: #ccc; max-width: 800px; margin: 20px auto 0; line-height: 1.5; }
     </style>
 </head>
-<body data-bs-spy="scroll" data-bs-target="#navbar">
+<body>
 
     <!-- Hero -->
     <section class="hero text-center" data-aos="fade">
@@ -31,9 +32,14 @@
             <h2 class="display-3">Táxi do Felipe - Transporte VIP para AC/DC 2026</h2>
             <p class="lead fs-2 mt-4">24/02 • 28/02 • 04/03 - Shows ESGOTADOS!</p>
             <p class="fs-1 mt-4">Leve até 4 amigos com conforto total ⚡</p>
-            <p class="price-highlight mt-4">R$ 500 ida + volta<br><small class="fs-4">para até 4 passageiros</small></p>
+            <p class="price-highlight mt-4">R$ 500 ida + volta<br><small class="fs-3">para até 4 passageiros</small></p>
+            <p class="price-note">
+                *Valor de R$ 500 válido para saída da região central de São Paulo e proximidades<br>
+                (ex: Centro, Avenida Paulista, Vila Mariana, Pinheiros, Jardins, Moema, Itaim Bibi, Brooklin etc.).<br>
+                Para outras regiões, consulte cotação personalizada via WhatsApp.
+            </p>
             <div class="mt-5">
-                <a href="https://wa.me/5511950002992?text=Olá Felipe! Quero reserva para AC/DC - até 4 pessoas" class="btn btn-cta text-white">
+                <a href="https://wa.me/5511950002992?text=Olá Felipe! Quero reserva para AC/DC - até 4 pessoas (região central)" class="btn btn-cta text-white">
                     <i class="fab fa-whatsapp"></i> RESERVAR AGORA (11) 95000-2992
                 </a>
             </div>
@@ -80,7 +86,7 @@
             <div class="row mt-5">
                 <div class="col-md-4" data-aos="fade-up">
                     <div class="testimonial-card">
-                        <p class="fs-4">"Levamos 4 pessoas por R$ 500! Pontual, carro top e o Felipe é nota 10."</p>
+                        <p class="fs-4">"R$ 500 para 4 pessoas saindo do centro foi o melhor negócio! Carro top e pontual."</p>
                         <strong>- Rafael C. (show anterior)</strong>
                     </div>
                 </div>
@@ -112,8 +118,13 @@
         <div class="container text-center bg-dark bg-opacity-75 py-5 rounded">
             <h2 class="display-4 text-danger">Oferta Exclusiva - Vagas Limitadas!</h2>
             <p class="price-highlight mt-4">R$ 500 ida + volta</p>
-            <p class="fs-2">Para até 4 passageiros • Preço fixo total • Sem surpresas</p>
-            <a href="https://wa.me/5511950002992?text=Olá Felipe! Reserva AC/DC para até 4 pessoas - R$500" class="btn btn-cta text-white mt-4">
+            <p class="fs-2">Para até 4 passageiros • Preço fixo total</p>
+            <p class="price-note mt-4">
+                *Valor de R$ 500 válido para saída da região central de São Paulo e proximidades<br>
+                (ex: Centro, Paulista, Vila Mariana, Pinheiros, Jardins, Moema, Itaim Bibi, Brooklin etc.).<br>
+                Outras regiões: cotação personalizada via WhatsApp.
+            </p>
+            <a href="https://wa.me/5511950002992?text=Olá Felipe! Reserva AC/DC - até 4 pessoas (região central) R$500" class="btn btn-cta text-white mt-4">
                 <i class="fab fa-whatsapp"></i> RESERVAR MEU GRUPO AGORA
             </a>
         </div>
@@ -133,7 +144,6 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
     <script>
         AOS.init({ duration: 1000 });
-        // Contagem regressiva para o primeiro show (24/02/2026)
         function updateCountdown() {
             const showDate = new Date("2026-02-24T00:00:00");
             const now = new Date();
